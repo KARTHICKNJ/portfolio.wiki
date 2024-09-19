@@ -1,0 +1,2 @@
+Personal Portfolio
+A professional portfolio website that showcases my skills, projects, and experiences. Built using modern web technologies like HTML, CSS, JavaScript, and frameworks like React, it demonstrates my abilities in front-end and back-end development. The site includes sections for project highlights, a resume, and contact information, providing a comprehensive overview of my work and expertise.
